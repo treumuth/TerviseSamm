@@ -1,0 +1,20 @@
+# Config (salasõnad)
+config/.env
+
+# PHP
+vendor/
+composer.lock
+
+# IDE
+.idea/
+.vscode/
+.cursor/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logid
+*.log

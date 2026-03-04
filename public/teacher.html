@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="et">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>TerviseSamm – Rühmad</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">TerviseSamm</div>
+    <nav class="nav">
+      <a href="teacher.html">Rühmad</a>
+      <a href="admin.html" id="adminLink" style="display:none">Haldus</a>
+    </nav>
+    <div class="right">
+      <span id="userName" class="muted"></span>
+      <button id="logoutBtn">Logi välja</button>
+    </div>
+  </header>
+
+  <main class="grid">
+    <section class="card">
+      <h2>Rühm</h2>
+      <select id="groupSelect">
+        <option value="">-- Vali rühm --</option>
+      </select>
+    </section>
+
+    <section class="card">
+      <h2>Koond</h2>
+      <div class="kpis">
+        <div class="kpi"><div class="muted">Osalus (14p)</div><div id="kpiParticipation">–</div></div>
+        <div class="kpi"><div class="muted">Keskmine (viimane)</div><div id="kpiAvgLast">–</div></div>
+        <div class="kpi"><div class="muted">Muutus</div><div id="kpiDelta">–</div></div>
+      </div>
+    </section>
+
+    <section class="card card-full">
+      <h2>Õpilased</h2>
+      <table class="table" id="studentsTable">
+        <thead><tr><th>Nimi</th><th>Viimane</th><th>Pushups</th><th>Trend</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </section>
+  </main>
+
+  <script src="js/api.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/teacher.js"></script>
+</body>
+</html>
